@@ -1,3 +1,4 @@
+***此项目仍然在实习学习 如果有大佬能提出建议 必将感激不尽***
 Deflow · 建筑能耗智能诊断平台
 > 把楼控系统（BA）导出的运行数据丢进去，几分钟得到一份带图表的节能诊断报告——哪里在浪费电、浪费多少、可能是什么原因。数据全程在浏览器本机解析，不上传任何服务器。
 A lightweight, browser-local building energy diagnosis tool. No upload, no cloud.
@@ -23,9 +24,7 @@ pip install -r requirements.txt
 python web_app.py
 ```
 浏览器打开 `http://127.0.0.1:8000`。
-技术栈
-层	技术
-界面	原生 HTML / CSS / JavaScript（苹果风格 Bento 布局）
+原生界面 HTML / CSS / JavaScript（苹果风格 Bento 布局）
 图表	Apache ECharts（本地离线）
 表格解析	SheetJS xlsx（本地离线）
 压缩包	JSZip（本地离线）
@@ -43,3 +42,4 @@ python web_app.py
 许可
 MIT License，详见 `LICENSE`。欢迎 Issue / PR。
 > 本项目为学习与演示用途，诊断结论仅供前期筛查参考，正式节能改造请咨询专业机构。
+***此项目仍然在实习学习 如果有大佬能提出建议 必将感激不尽***
